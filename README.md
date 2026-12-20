@@ -1,29 +1,49 @@
 # Victor Eboh
 
-Team Lead, Security Analyst, focused on governance, risk, and compliance. Based in Canada. 7+ years in security and GRC.
+**Team Lead, Security Analyst (GRC)** | Winnipeg, Canada | Open to remote
 
-CISM, CRISC, CySA+, ISO 27001 Lead Implementer
+CISM | CRISC | CySA+ | ISO 27001 Lead Implementer
 
-## Career path
+I build security compliance programs that pass the audit the first time and keep running after the auditor leaves.
 
-Security Analyst, then Senior Security and GRC Analyst, now Team Lead.
+## Results
 
-I started on the hands-on side of security, moved into audits and risk, and now lead a team of GRC analysts.
+| Result | How |
+|---|---|
+| ISO 27001 certification in 6 months and a SOC 2 Type II report with zero exceptions, both on the first attempt | Built the control set, evidence register, and risk process from scratch |
+| SOX ITGC results cut from 10 control gaps to 2 recommendations | Audit lead from scoping through remediation |
+| IT risk register halved, from 100+ to 50 active risks | An owner and a deadline for every risk, and closure only on verified evidence |
+| Third-party risk program covering 200+ vendors | New vendors reviewed within 2 business days of receiving their information |
+| Team of 3 GRC analysts led for 3+ years | Hiring, priorities, 1:1s, and performance reviews |
 
-## What I have delivered
+Career path: Security Analyst, then Senior Security and GRC Analyst, now Team Lead.
 
-- Built a GRC program from scratch, with clean SOC 2 Type II and ISO 27001 results on the first attempt
-- Run PCI DSS compliance across all 12 requirements
-- Manage a third-party risk program covering 200+ vendors
-- Act as the audit contact for SOX IT general controls
+## How I would run your program in the first 90 days
 
-## Start here
+**Days 1 to 30: baseline.** Read the last audit reports and open findings. Meet every control owner. List the frameworks and contracts the company answers to. Deliver a one-page picture of where risk sits, for leadership.
 
-- [Executive Risk Reporting](https://github.com/ebohc/grc-toolkit/tree/main/executive-risk-reporting): a one-page board report with risk appetite, eight indicators, and three decisions
-- [Zero-to-Audit-Ready Runbook](https://github.com/ebohc/grc-toolkit/tree/main/audit-readiness-runbook): the order of work for a first SOC 2 Type II or ISO 27001 audit
-- [AWS compliance case study](https://github.com/ebohc/grc-toolkit/blob/main/aws-continuous-compliance/case-study.md): a control gap found, fixed, and re-tested in a live account
+**Days 31 to 60: fix what the auditor will find first.** Give every gap an owner and a date. Move evidence collection into normal work, so nobody scrambles before fieldwork. Put access reviews and vendor reviews on a fixed calendar.
 
-The rest is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organized by the questions leadership, auditors, and engineers ask.
+**Days 61 to 90: report and run.** Agree risk appetite with leadership. Report a short set of indicators each quarter, with the decisions needed. Publish the audit calendar for the year and set the team's priorities against it.
+
+## Selected work
+
+| Project | What it shows |
+|---|---|
+| [Executive Risk Reporting](https://github.com/ebohc/grc-toolkit/tree/main/executive-risk-reporting) | A one-page board report with risk appetite, 8 indicators, and 3 decisions |
+| [AI Governance Program](https://github.com/ebohc/grc-toolkit/tree/main/ai-governance-program) | AI inventory, risk tiering, and 18 controls mapped to ISO/IEC 42001, the NIST AI RMF, and the EU AI Act |
+| [Zero-to-Audit-Ready Runbook](https://github.com/ebohc/grc-toolkit/tree/main/audit-readiness-runbook) | The order of work for a first SOC 2 Type II or ISO 27001 audit |
+| [PCI DSS Targeted Risk Analysis](https://github.com/ebohc/grc-toolkit/tree/main/pci-dss-tra) | All 9 frequency-based TRAs under PCI DSS v4.0.1, worked through |
+| [AWS compliance case study](https://github.com/ebohc/grc-toolkit/blob/main/aws-continuous-compliance/case-study.md) | A control gap found, fixed, and re-tested in a live AWS account |
+| [Vendor Risk Framework](https://github.com/ebohc/grc-toolkit/tree/main/vendor-risk-assessment-framework) | A weighted scoring model with review cycles set by risk |
+
+Everything is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organized by the questions leadership, auditors, and engineers ask.
+
+## Frameworks and tools
+
+**Frameworks:** SOC 2, ISO 27001, PCI DSS v4.0.1, SOX ITGC, NIST CSF 2.0, NIST SP 800-53, ISO/IEC 42001, NIST AI RMF, EU AI Act, DORA, NIS2
+
+**Tools:** AWS, ServiceNow GRC, Drata, OneTrust, Tenable, Jira, Python, Terraform
 
 ## Contact
 
