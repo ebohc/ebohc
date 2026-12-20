@@ -62,4 +62,4 @@ Everything is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organi
 
 ## Contact
 
-ebohc@protonmail.com | [eboh.ca](https://eboh.ca)
+victor@eboh.ca | [eboh.ca](https://eboh.ca)
