@@ -32,16 +32,19 @@ Career path: Security Analyst, then Senior Security and GRC Analyst, now Team Le
 |---|---|
 | [Executive Risk Reporting](https://github.com/ebohc/grc-toolkit/tree/main/executive-risk-reporting) | A one-page board report with risk appetite, 8 indicators, and 3 decisions |
 | [AI Governance Program](https://github.com/ebohc/grc-toolkit/tree/main/ai-governance-program) | AI inventory, risk tiering, and 18 controls mapped to ISO/IEC 42001, the NIST AI RMF, and the EU AI Act |
+| [GRC Team Operating Model](https://github.com/ebohc/grc-toolkit/tree/main/grc-team-operating-model) | How I run a GRC team: responsibilities, a 12-month calendar, a capacity model, and a career ladder |
+| [Ransomware Resilience and Recovery](https://github.com/ebohc/grc-toolkit/tree/main/ransomware-resilience) | Recovery tiers, a backup gap check, and who decides what in the first 72 hours |
+| [Canadian Privacy Program](https://github.com/ebohc/grc-toolkit/tree/main/canadian-privacy-program) | Breach assessment and reporting under PIPEDA and Quebec Law 25 |
 | [Zero-to-Audit-Ready Runbook](https://github.com/ebohc/grc-toolkit/tree/main/audit-readiness-runbook) | The order of work for a first SOC 2 Type II or ISO 27001 audit |
 | [PCI DSS Targeted Risk Analysis](https://github.com/ebohc/grc-toolkit/tree/main/pci-dss-tra) | All 9 frequency-based TRAs under PCI DSS v4.0.1, worked through |
 | [AWS compliance case study](https://github.com/ebohc/grc-toolkit/blob/main/aws-continuous-compliance/case-study.md) | A control gap found, fixed, and re-tested in a live AWS account |
-| [Vendor Risk Framework](https://github.com/ebohc/grc-toolkit/tree/main/vendor-risk-assessment-framework) | A weighted scoring model with review cycles set by risk |
+| [GRC Platform Selection](https://github.com/ebohc/grc-toolkit/tree/main/grc-platform-selection) | Choosing a GRC platform with knockouts, a locked scorecard, and three-year cost |
 
 Everything is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organized by the questions leadership, auditors, and engineers ask.
 
 ## Frameworks and tools
 
-**Frameworks:** SOC 2, ISO 27001, PCI DSS v4.0.1, SOX ITGC, NIST CSF 2.0, NIST SP 800-53, ISO/IEC 42001, NIST AI RMF, EU AI Act, DORA, NIS2
+**Frameworks and laws:** SOC 2, ISO 27001, PCI DSS v4.0.1, SOX ITGC, NIST CSF 2.0, NIST SP 800-53, ISO/IEC 42001, NIST AI RMF, EU AI Act, PIPEDA, Quebec Law 25, DORA, NIS2
 
 **Tools:** AWS, ServiceNow GRC, Drata, OneTrust, Tenable, Jira, Python, Terraform
 
