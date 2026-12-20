@@ -1,6 +1,6 @@
 # Victor Eboh
 
-**Team Lead, Security Analyst (GRC)** | Winnipeg, Canada | Open to remote
+**Team Lead, Security Analyst (GRC)** | Canada | Open to remote
 
 CISM | CRISC | CySA+ | ISO 27001 Lead Implementer
 
@@ -16,7 +16,15 @@ I build security compliance programs that pass the audit the first time and keep
 | Third-party risk program covering 200+ vendors | New vendors reviewed within 2 business days of receiving their information |
 | Team of 3 GRC analysts led for 3+ years | Hiring, priorities, 1:1s, and performance reviews |
 
-Career path: Security Analyst, then Senior Security and GRC Analyst, now Team Lead.
+## Career path
+
+I started on the operations side, handling incidents and alerts. That is why my control designs hold up for the people who run them.
+
+| Role | What I owned |
+|---|---|
+| **Team Lead, Security Analyst (GRC)** | A team of 3 analysts, the audit and risk calendar, and reporting to leadership. Led ISO 27001, SOC 2 Type II, SOX ITGC, and PCI DSS work, plus third-party risk for 200+ vendors |
+| **Senior Security and GRC Analyst** | The evidence process for 80+ SOC 2 and ISO 27001 controls, later the base of the full GRC program. Cut critical vulnerabilities by 40% and closed 12 critical AWS configuration gaps before audit season |
+| **Security Analyst** | 20+ security incidents handled from detection to closure at a regulated pension fund administrator, plus evidence for regulator audits |
 
 ## How I would run your program in the first 90 days
 
