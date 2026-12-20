@@ -4,7 +4,7 @@
 
 CISM | CRISC | CySA+ | ISO 27001 Lead Implementer
 
-I build security compliance programs that pass the audit the first time and keep running after the auditor leaves.
+I build security compliance programs that pass the audit the first time. I lead the teams that run them to work faster and grow into bigger roles.
 
 ## Results
 
