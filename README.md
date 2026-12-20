@@ -58,7 +58,7 @@ Everything is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organi
 
 **Frameworks and laws:** SOC 2, ISO 27001, PCI DSS v4.0.1, SOX ITGC, NIST CSF 2.0, NIST SP 800-53, ISO/IEC 42001, NIST AI RMF, EU AI Act, PIPEDA, Quebec Law 25, DORA, NIS2
 
-**Tools:** AWS, ServiceNow GRC, Drata, OneTrust, Tenable, Jira, Python, Terraform
+**Tools:** Splunk, CrowdStrike, Tenable, KnowBe4, AWS GuardDuty and Security Hub, Drata, Complyance, ServiceNow GRC, OneTrust, Jira, Python, Terraform
 
 ## Contact
 
