@@ -1,22 +1,30 @@
-# Hi, I'm Victor 👋
+# Victor Eboh
 
-**Security Compliance Analyst (GRC)** with 7+ years building and maintaining security programs that pass audits and protect the business.
+Team Lead, Security Analyst, focused on governance, risk, and compliance. Based in Canada. 7+ years in security and GRC.
 
-I work at the intersection of governance, risk, and compliance - turning framework requirements into control designs, evidence pipelines, and documentation that actually survives an audit.
+CISM, CRISC, CySA+, ISO 27001 Lead Implementer
 
-## What I work with
+## Career path
 
-`SOC 2` `ISO 27001` `NIST CSF` `NIST 800-53` `PCI DSS` `EU DORA / AI Act / NIS2` `AWS` `Terraform` `Python`
+Security Analyst, then Senior Security and GRC Analyst, now Team Lead.
 
-## Featured project
+I started on the hands-on side of security, moved into audits and risk, and now lead a team of GRC analysts.
 
-**[grc-toolkit](https://github.com/ebohc/grc-toolkit)** — my main body of work: original GRC artifacts covering risk analysis, control mapping, audit-readiness run-books, continuous compliance monitoring (AWS GuardDuty + Config), vendor risk, incident response, and framework crosswalks (SOC 2 - ISO 27001 - NIST - PCI DSS). Built from real GRC practice, verified where possible against a live AWS account, no client or employer data used.
+## What I have delivered
 
-## About the work
+- Built a GRC program from scratch, with clean SOC 2 Type II and ISO 27001 results on the first attempt
+- Run PCI DSS compliance across all 12 requirements
+- Manage a third-party risk program covering 200+ vendors
+- Act as the audit contact for SOX IT general controls
 
-Everything here reflects methodology, not just theory — control mappings and templates are built the way I'd actually run them in a professional environment, then documented so someone else could pick them up and run an audit-readiness program from scratch.
+## Start here
 
-## Get in touch
+- [Executive Risk Reporting](https://github.com/ebohc/grc-toolkit/tree/main/executive-risk-reporting): a one-page board report with risk appetite, eight indicators, and three decisions
+- [Zero-to-Audit-Ready Runbook](https://github.com/ebohc/grc-toolkit/tree/main/audit-readiness-runbook): the order of work for a first SOC 2 Type II or ISO 27001 audit
+- [AWS compliance case study](https://github.com/ebohc/grc-toolkit/blob/main/aws-continuous-compliance/case-study.md): a control gap found, fixed, and re-tested in a live account
 
-📧 ebohc@protonmail.com
-🔗 [LinkedIn](https://www.linkedin.com/in/evictorc/)
+The rest is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organized by the questions leadership, auditors, and engineers ask.
+
+## Contact
+
+ebohc@protonmail.com
