@@ -40,6 +40,8 @@ Career path: Security Analyst, then Senior Security and GRC Analyst, now Team Le
 | [AWS compliance case study](https://github.com/ebohc/grc-toolkit/blob/main/aws-continuous-compliance/case-study.md) | A control gap found, fixed, and re-tested in a live AWS account |
 | [Identity and Access Governance](https://github.com/ebohc/grc-toolkit/tree/main/identity-access-governance) | Leaver, mover, and admin access controls, with a test proving the 24-hour leaver rule |
 | [Control Testing Method](https://github.com/ebohc/grc-toolkit/tree/main/control-testing-method) | Testing controls the way an auditor will, including how to judge an exception |
+| [SOX IT General Controls Program](https://github.com/ebohc/grc-toolkit/tree/main/sox-itgc-program) | How 10 year-one audit gaps became 2, and why timing decided the last two |
+| [Security Budget and Business Case](https://github.com/ebohc/grc-toolkit/tree/main/security-budget-business-case) | A budget split into run and change, and a business case that states its weak point |
 | [GRC Platform Selection](https://github.com/ebohc/grc-toolkit/tree/main/grc-platform-selection) | Choosing a GRC platform with knockouts, a locked scorecard, and three-year cost |
 
 Everything is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organized by the questions leadership, auditors, and engineers ask.
