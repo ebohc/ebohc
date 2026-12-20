@@ -1,6 +1,6 @@
 # Victor Eboh
 
-**Team Lead, Security Analyst (GRC)** | Canada | Open to remote
+**Team Lead, Security Analyst (GRC)** | Canada | Remote or hybrid
 
 CISM | CRISC | CySA+ | ISO 27001 Lead Implementer
 
