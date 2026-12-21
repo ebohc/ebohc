@@ -45,6 +45,7 @@ I started on the operations side, handling incidents and alerts. That is why my 
 | [Canadian Privacy Program](https://github.com/ebohc/grc-toolkit/tree/main/canadian-privacy-program) | Breach assessment and reporting under PIPEDA and Quebec Law 25 |
 | [Zero-to-Audit-Ready Runbook](https://github.com/ebohc/grc-toolkit/tree/main/audit-readiness-runbook) | The order of work for a first SOC 2 Type II or ISO 27001 audit |
 | [PCI DSS Targeted Risk Analysis](https://github.com/ebohc/grc-toolkit/tree/main/pci-dss-tra) | All 9 frequency-based TRAs under PCI DSS v4.0.1, worked through |
+| [Domain and email security case study](https://github.com/ebohc/grc-toolkit/tree/main/domain-email-security-case-study) | Live controls on eboh.ca: DMARC on reject, DNSSEC, CAA, and a content security policy, with the gaps I found |
 | [AWS compliance case study](https://github.com/ebohc/grc-toolkit/blob/main/aws-continuous-compliance/case-study.md) | A control gap found, fixed, and re-tested in a live AWS account |
 | [Identity and Access Governance](https://github.com/ebohc/grc-toolkit/tree/main/identity-access-governance) | Leaver, mover, and admin access controls, with a test proving the 24-hour leaver rule |
 | [Control Testing Method](https://github.com/ebohc/grc-toolkit/tree/main/control-testing-method) | Testing controls the way an auditor will, including how to judge an exception |
