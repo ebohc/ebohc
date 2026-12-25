@@ -49,6 +49,8 @@ I started on the operations side, handling incidents and alerts. That is why my 
 | [Zero Trust lab case study](https://github.com/ebohc/grc-toolkit/tree/main/zero-trust-lab) | A private app behind Cloudflare Access and DNS filtering that blocks malware and phishing, with the failed logins and open gaps shown |
 | [AWS baseline and automatic threat response](https://github.com/ebohc/grc-toolkit/tree/main/aws-baseline-auto-response) | Terraform baseline scored by Security Hub, plus a function that contains compromised servers and stolen keys. 15 tests and a clean security scan |
 
+**One-page case studies (PDF):** [Executive Risk Reporting](https://eboh.ca/case-studies/executive-risk-reporting.pdf) | [SOX IT General Controls](https://eboh.ca/case-studies/sox-itgc.pdf) | [GRC Workbench](https://eboh.ca/case-studies/grc-workbench.pdf)
+
 Everything is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organized by the questions leadership, auditors, and engineers ask.
 
 ## Frameworks and tools
