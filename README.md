@@ -42,21 +42,12 @@ I started on the operations side, handling incidents and alerts. That is why my 
 |---|---|
 | [GRC Workbench](https://eboh.ca/grc-workbench/) | Live demo: three frameworks, one proof library, a risk register and a board summary. Change an answer and watch eight gaps become four |
 | [Executive Risk Reporting](https://github.com/ebohc/grc-toolkit/tree/main/executive-risk-reporting) | A one-page board report with risk appetite, 8 indicators, and 3 decisions |
-| [AI Governance Program](https://github.com/ebohc/grc-toolkit/tree/main/ai-governance-program) | AI inventory, risk tiering, and 18 controls mapped to ISO/IEC 42001, the NIST AI RMF, and the EU AI Act |
 | [GRC Team Operating Model](https://github.com/ebohc/grc-toolkit/tree/main/grc-team-operating-model) | How I run a GRC team: responsibilities, a 12-month calendar, a capacity model, and a career ladder |
-| [Ransomware Resilience and Recovery](https://github.com/ebohc/grc-toolkit/tree/main/ransomware-resilience) | Recovery tiers, a backup gap check, and who decides what in the first 72 hours |
-| [Canadian Privacy Program](https://github.com/ebohc/grc-toolkit/tree/main/canadian-privacy-program) | Breach assessment and reporting under PIPEDA and Quebec Law 25 |
+| [AI Governance Program](https://github.com/ebohc/grc-toolkit/tree/main/ai-governance-program) | AI inventory, risk tiering, and 18 controls mapped to ISO/IEC 42001, the NIST AI RMF, and the EU AI Act |
+| [SOX IT General Controls Program](https://github.com/ebohc/grc-toolkit/tree/main/sox-itgc-program) | How 10 year-one audit gaps became 2, and why timing decided the last two |
 | [Zero-to-Audit-Ready Runbook](https://github.com/ebohc/grc-toolkit/tree/main/audit-readiness-runbook) | The order of work for a first SOC 2 Type II or ISO 27001 audit |
-| [PCI DSS Targeted Risk Analysis](https://github.com/ebohc/grc-toolkit/tree/main/pci-dss-tra) | All 9 frequency-based TRAs under PCI DSS v4.0.1, worked through |
-| [Domain and email security case study](https://github.com/ebohc/grc-toolkit/tree/main/domain-email-security-case-study) | Live controls on eboh.ca: DMARC on reject, DNSSEC, CAA, and a content security policy, with the gaps I found |
 | [Zero Trust lab case study](https://github.com/ebohc/grc-toolkit/tree/main/zero-trust-lab) | A private app behind Cloudflare Access and DNS filtering that blocks malware and phishing, with the failed logins and open gaps shown |
 | [AWS baseline and automatic threat response](https://github.com/ebohc/grc-toolkit/tree/main/aws-baseline-auto-response) | Terraform baseline scored by Security Hub, plus a function that contains compromised servers and stolen keys. 15 tests and a clean security scan |
-| [AWS compliance case study](https://github.com/ebohc/grc-toolkit/blob/main/aws-continuous-compliance/case-study.md) | A control gap found, fixed, and re-tested in a live AWS account |
-| [Identity and Access Governance](https://github.com/ebohc/grc-toolkit/tree/main/identity-access-governance) | Leaver, mover, and admin access controls, with a test proving the 24-hour leaver rule |
-| [Control Testing Method](https://github.com/ebohc/grc-toolkit/tree/main/control-testing-method) | Testing controls the way an auditor will, including how to judge an exception |
-| [SOX IT General Controls Program](https://github.com/ebohc/grc-toolkit/tree/main/sox-itgc-program) | How 10 year-one audit gaps became 2, and why timing decided the last two |
-| [Security Budget and Business Case](https://github.com/ebohc/grc-toolkit/tree/main/security-budget-business-case) | A budget split into run and change, and a business case that states its weak point |
-| [GRC Platform Selection](https://github.com/ebohc/grc-toolkit/tree/main/grc-platform-selection) | Choosing a GRC platform with knockouts, a locked scorecard, and three-year cost |
 
 Everything is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organized by the questions leadership, auditors, and engineers ask.
 
