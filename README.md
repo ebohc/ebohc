@@ -1,10 +1,12 @@
 # Victor Eboh
 
-**Team Lead, Security Analyst (GRC)** | Canada | Remote or hybrid
+**GRC Manager** | Canada | Remote or hybrid | [eboh.ca](https://eboh.ca)
 
 CISM | CRISC | CySA+ | ISO 27001 Lead Implementer
 
-I build security compliance programs that pass the audit the first time. I lead the teams that run them to work faster and grow into bigger roles.
+I take security compliance programs from nothing to audit-ready, and I report risk to executives in terms they can act on. I lead the teams that keep those programs running.
+
+**Try it:** [GRC Workbench](https://eboh.ca/grc-workbench/) is a live demo of how I run a program. One made-up manufacturer, ISO 27001, NIST CSF 2.0 and CPCSC Level 1, and what to fix first. It opens in your browser, with nothing to install and no login.
 
 ## Results
 
@@ -38,6 +40,7 @@ I started on the operations side, handling incidents and alerts. That is why my 
 
 | Project | What it shows |
 |---|---|
+| [GRC Workbench](https://eboh.ca/grc-workbench/) | Live demo: three frameworks, one proof library, a risk register and a board summary. Change an answer and watch eight gaps become four |
 | [Executive Risk Reporting](https://github.com/ebohc/grc-toolkit/tree/main/executive-risk-reporting) | A one-page board report with risk appetite, 8 indicators, and 3 decisions |
 | [AI Governance Program](https://github.com/ebohc/grc-toolkit/tree/main/ai-governance-program) | AI inventory, risk tiering, and 18 controls mapped to ISO/IEC 42001, the NIST AI RMF, and the EU AI Act |
 | [GRC Team Operating Model](https://github.com/ebohc/grc-toolkit/tree/main/grc-team-operating-model) | How I run a GRC team: responsibilities, a 12-month calendar, a capacity model, and a career ladder |
@@ -59,7 +62,7 @@ Everything is in the [GRC Toolkit](https://github.com/ebohc/grc-toolkit), organi
 
 ## Frameworks and tools
 
-**Frameworks and laws:** SOC 2, ISO 27001, PCI DSS v4.0.1, SOX ITGC, NIST CSF 2.0, NIST SP 800-53, ISO/IEC 42001, NIST AI RMF, EU AI Act, PIPEDA, Quebec Law 25, DORA, NIS2
+**Frameworks and laws:** SOC 2, CPCSC, CMMC, ISO 27001, PCI DSS v4.0.1, SOX ITGC, NIST CSF 2.0, NIST SP 800-53, ISO/IEC 42001, NIST AI RMF, EU AI Act, PIPEDA, Quebec Law 25, DORA, NIS2
 
 **Tools:** Splunk, CrowdStrike, Tenable, KnowBe4, AWS GuardDuty and Security Hub, Drata, Complyance, ServiceNow GRC, OneTrust, Jira, Python, Terraform
 
